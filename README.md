@@ -11,6 +11,7 @@ license.
 | Project | What it does |
 | --- | --- |
 | [DiSCiNFO for Windows](https://github.com/DiscInfo/DiSCiNFO-for-Windows) | Blu-ray **and** DVD analysis in the style of BDInfo, with the measured *visible* aspect ratio |
+| [DiSCiNFO for Linux](https://github.com/DiscInfo/DiSCiNFO-for-Linux) | The same as a command line tool for Linux (one file, nothing to install) |
 
 ### Kodi add-ons
 
