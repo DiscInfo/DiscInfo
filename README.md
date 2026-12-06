@@ -10,7 +10,7 @@ license.
 
 | Project | What it does |
 | --- | --- |
-| [DiSCiNFO](https://github.com/DiscInfo/DiSCiNFO) | Blu-ray **and** DVD analysis in the style of BDInfo, with the measured *visible* aspect ratio |
+| [DiSCiNFO for Windows](https://github.com/DiscInfo/DiSCiNFO-for-Windows) | Blu-ray **and** DVD analysis in the style of BDInfo, with the measured *visible* aspect ratio |
 
 ### Kodi add-ons
 
@@ -26,7 +26,7 @@ license.
   live together; the ready-to-use packages are attached to the project's
   [Releases](https://docs.github.com/en/repositories/releasing-projects-on-github).
 * **Names**
-  * Apps: the product name, e.g. `DiSCiNFO`.
+  * Apps: the product name plus the platform, e.g. `DiSCiNFO-for-Windows`.
   * Kodi add-ons: the add-on id, e.g. `plugin.video.example`, `script.example`,
     `skin.example`. The Kodi repository add-on is `repository.discinfo`.
   * XenForo add-ons: `xf-` + the add-on name, e.g. `xf-example`.
